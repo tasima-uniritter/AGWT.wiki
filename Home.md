@@ -10,7 +10,7 @@ John Eventos
 #### Como gestor de eventos
 #### Quero ter a possibilidade de criar eventos
 #### Para que meus clientes tenham conhecimento de eventos e suas datas
-
+##
 **# **Critério 1****
 * Dado que quero criar um evento
 * Quando  carregar o formulário
@@ -36,7 +36,7 @@ John Eventos
 #### Como gestor de eventos
 #### Quero ter inúmeros tipos de ingresso
 #### Para que eu possa atingir vários níveis de público
-
+##
 **# **Critério 1****
 * Dado que quero disponibilizar um ingresso VIP
 * Quando informar o valor
@@ -62,3 +62,4 @@ John Eventos
 #### Como gestor de eventos 
 #### Quero para cada evento disponibilizar variados tipos de ingressos com período de vendas 
 #### Para que eu possa atingir vários níveis de público
+##
