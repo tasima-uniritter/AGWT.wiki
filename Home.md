@@ -63,6 +63,25 @@ John Eventos
 #### Quero para cada evento disponibilizar variados tipos de ingressos com período de vendas 
 #### Para que eu possa atingir vários níveis de público
 ##
+**# **Critério 1****
+* Dado que pretendo disponibilizar venda online
+* Quando cadastrar o evento
+* Então quero definir um período de venda
+
+**# **Critério 2****
+* Dado que quero criar um evento
+* Quando informar data de início de venda posterior a data fim de venda do evento
+* Então sistema não deve permitir salvar e informa a mensagem:  "A data de início de venda deve ser inferior a data de fim"
+
+**# **Critério 3****
+* Dado que quero vincular os tipos de ingressos existentes ao evento
+* Quando cadastrar o evento
+* Então quero definir quais tipos de ingressos estarão disponíveis
+
+**# **Critério 4****
+* Dado que quero criar um evento com ingressos
+* Quando salvar e ocorrer ingressos duplicados
+* Então sistema não deve permitir salvar
 
 ## US #4 - Disponibilizar Descontos
 ##
@@ -70,4 +89,29 @@ John Eventos
 #### Quero disponibilizar descontos em ingressos conforme a lei e também para o meu programa de associados 
 #### Para que eu possa atender a lei e dar vantagens para meus associados
 ##
+
+**# **Critério 1****
+* Dado que sou estudante
+* Quando for calcular valor do ingresso
+* Então deverá dar 50% de desconto
+
+**# **Critério 2****
+* Dado que sou idoso
+* Quando for calcular valor do ingresso
+* Então deverá dar 50% de desconto
+
+**# **Critério 3****
+* Dado que sou membro gold
+* Quando for calcular valor do ingresso
+* Então deverá dar 75% de desconto
+
+**# **Critério 4****
+* Dado que sou membro silver
+* Quando for calcular valor do ingresso
+* Então deverá dar 60% de desconto
+
+**# **Critério 5****
+* Dado que sou público geral
+* Quando for calcular valor do ingresso
+* Então não deverá dar nenhum tipo de desconto
 
