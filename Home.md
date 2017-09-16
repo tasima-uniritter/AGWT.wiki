@@ -1,4 +1,4 @@
-Welcome to the AGWT wiki!
+> Welcome to the AGWT wiki!
 
 -> http://dontpad.com/john-eventos-user-stories
 
@@ -63,3 +63,11 @@ John Eventos
 #### Quero para cada evento disponibilizar variados tipos de ingressos com período de vendas 
 #### Para que eu possa atingir vários níveis de público
 ##
+
+## US #4 - Disponibilizar Descontos
+##
+#### Como gestor de eventos 
+#### Quero disponibilizar descontos em ingressos conforme a lei e também para o meu programa de associados 
+#### Para que eu possa atender a lei e dar vantagens para meus associados
+##
+
